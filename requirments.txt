@@ -1,0 +1,23 @@
+# Web Automation
+selenium==4.15.2
+webdriver-manager==4.0.1
+
+# Testing Framework
+pytest==7.4.3
+pytest-html==4.1.1
+allure-pytest==2.13.2
+
+# Data Processing
+pandas==2.1.3
+
+# HTTP Requests (if needed for future API testing)
+requests==2.31.0
+
+# Additional Testing Utilities
+pytest-xdist==3.4.0  # Parallel test execution
+pytest-rerunfailures==12.0  # Retry failed tests
+
+# Development Tools (optional)
+pytest-cov==4.1.0  # Code coverage
+black==23.10.1  # Code formatter
+flake8==6.1.0  # Code linter

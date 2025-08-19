@@ -1,0 +1,8 @@
+{
+  "environment": {
+    "wait_time": 8,
+    "base_url": "https://www.adamchoi.co.uk/overs/detailed",
+    "export_path": "./exported_data/",
+    "screenshot_path": "./screenshots/"
+  }
+}
